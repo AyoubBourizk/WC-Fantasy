@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log
+.env
+.git
+*.test.js
+tests/
+coverage/
+mobile/
+*.log
+logs/
+rapport/
+photos/
+rapport_pfa.*
+.playwright-mcp/
+.remember/
+.idea/
